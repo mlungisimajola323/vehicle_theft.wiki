@@ -5,3 +5,5 @@ User Interface Creation:
 2. Add attributes
 
 3. Make the UI functional
+
+4. Implement navigation
